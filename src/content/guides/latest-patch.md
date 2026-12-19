@@ -18,8 +18,8 @@ sources:
 related:
   - title: "Workshop overview"
     href: "/workshop/"
-  - title: "Updates hub"
-    href: "/updates/"
+  - title: "All Active Matter guides"
+    href: "/guides/"
 ---
 
 ## Current patch note

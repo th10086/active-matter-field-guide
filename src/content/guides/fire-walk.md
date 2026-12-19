@@ -18,8 +18,8 @@ sources:
 related:
   - title: "Anomalies guide"
     href: "/anomalies/"
-  - title: "Updates hub"
-    href: "/updates/"
+  - title: "All Active Matter guides"
+    href: "/guides/"
 ---
 
 ## Confirmed additions
